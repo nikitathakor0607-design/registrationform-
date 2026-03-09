@@ -1,0 +1,143 @@
+/* src/styles/AdmissionForm.css */
+
+@import url('https://fonts.googleapis.com/css2?family=Playfair+Display:wght@700&family=Inter:wght@400;500;600;700&display=swap');
+
+.admission-wrapper {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  min-height: calc(100vh - 80px);
+  background: radial-gradient(circle at top right, #1e293b, #0f172a);
+  padding: 40px 20px;
+}
+
+.form-container {
+  background: rgba(30, 41, 59, 0.7);
+  backdrop-filter: blur(20px);
+  -webkit-backdrop-filter: blur(20px);
+  width: 100%;
+  max-width: 900px;
+  border-radius: 24px;
+  border: 1px solid rgba(255, 255, 255, 0.1);
+  box-shadow: 0 25px 50px -12px rgba(0, 0, 0, 0.5);
+  overflow: hidden;
+}
+
+.form-header {
+  padding: 40px 40px 10px;
+  text-align: center;
+  background: rgba(255, 255, 255, 0.02);
+}
+
+.step-indicator {
+  display: block;
+  font-size: 0.75rem;
+  color: #c5a059;
+  text-transform: uppercase;
+  letter-spacing: 3px;
+  font-weight: 700;
+  margin-bottom: 10px;
+}
+
+.luxury-text {
+  font-family: 'Playfair Display', serif;
+  font-size: 2rem;
+  margin: 0;
+  background: linear-gradient(to right, #c5a059, #f1d295);
+  -webkit-background-clip: text;
+  -webkit-text-fill-color: transparent;
+}
+
+.progress-container {
+  width: 100%;
+  height: 6px;
+  background-color: rgba(255, 255, 255, 0.1);
+  border-radius: 10px;
+  margin: 25px 0 10px;
+  overflow: hidden;
+}
+
+.progress-bar {
+  height: 100%;
+  background: linear-gradient(90deg, #c5a059, #f1d295);
+  transition: width 0.6s cubic-bezier(0.65, 0, 0.35, 1);
+}
+
+.form-content {
+  padding: 40px;
+  min-height: 480px;
+  color: #f1f5f9;
+}
+
+.form-footer {
+  padding: 30px 40px;
+  background-color: rgba(0, 0, 0, 0.2);
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  border-top: 1px solid rgba(255, 255, 255, 0.05);
+}
+
+.footer-left, .footer-right {
+  flex: 1;
+  display: flex;
+}
+
+.footer-right {
+  justify-content: flex-end;
+}
+
+.btn-nav {
+  padding: 14px 32px;
+  border-radius: 12px;
+  font-weight: 600;
+  cursor: pointer;
+  border: none;
+  font-size: 0.9rem;
+  text-transform: uppercase;
+  letter-spacing: 1px;
+  transition: all 0.3s ease;
+}
+
+.btn-prev {
+  background: transparent;
+  color: #f1f5f9;
+  border: 1px solid rgba(255, 255, 255, 0.2);
+}
+
+.btn-prev:hover {
+  background: rgba(255, 255, 255, 0.1);
+  border-color: #c5a059;
+}
+
+.btn-next {
+  background: linear-gradient(135deg, #c5a059 0%, #a6813e 100%);
+  color: #0f172a;
+}
+
+.btn-submit {
+  background: linear-gradient(135deg, #27ae60 0%, #1e8449 100%);
+  color: white;
+}
+
+/* FIXED: Responsive Adjustments Comment Closed Below */
+@media (max-width: 600px) {
+  .form-container { border-radius: 0; }
+  .form-content { padding: 25px; }
+  .btn-nav { padding: 12px 20px; font-size: 0.8rem; }
+}
+
+/* Add this to AdmissionForm.css */
+.form-content {
+  overflow: hidden; /* Prevents scrollbars during slide animation */
+  position: relative;
+}
+
+/* Luxury Hover effect for all buttons */
+.btn-nav, .btn-download, .btn-home {
+  transition: transform 0.2s cubic-bezier(0.175, 0.885, 0.32, 1.275), box-shadow 0.2s ease;
+}
+
+.btn-nav:active {
+  transform: scale(0.95);
+}

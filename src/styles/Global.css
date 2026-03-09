@@ -1,0 +1,108 @@
+/* src/styles/Global.css */
+
+@import url('https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&family=Playfair+Display:wght@700&display=swap');
+
+:root {
+  /* --- Luxury Light Palette (Pearl & Slate) --- */
+  --bg-color: #f8fafc;
+  --card-bg: #ffffff;
+  --text-main: #0f172a;
+  --text-muted: #64748b;
+  --primary-accent: #c5a059; /* Sophisticated Gold */
+  --primary-hover: #b08d4a;
+  --secondary-accent: #1e293b;
+  --input-border: #e2e8f0;
+  --input-focus: #c5a059;
+  --success: #10b981;
+  --error: #ef4444;
+  --nav-shadow: 0 4px 20px rgba(0, 0, 0, 0.03);
+  --glass-effect: rgba(255, 255, 255, 0.8);
+}
+
+body.dark-theme {
+  /* --- Luxury Dark Palette (Midnight & Gold) --- */
+  --bg-color: #0f172a; /* Deep Navy Black */
+  --card-bg: #1e293b; /* Slate Blue-Grey */
+  --text-main: #f1f5f9;
+  --text-muted: #94a3b8;
+  --primary-accent: #c5a059; /* Signature Gold */
+  --primary-hover: #dcc08d;
+  --secondary-accent: #334155;
+  --input-border: #334155;
+  --input-focus: #c5a059;
+  --success: #34d399;
+  --error: #f87171;
+  --nav-shadow: 0 10px 30px rgba(0, 0, 0, 0.4);
+  --glass-effect: rgba(30, 41, 59, 0.8);
+}
+
+/* 2. Professional Resets & Smoothness */
+* {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+  -webkit-tap-highlight-color: transparent;
+}
+
+html {
+  scroll-behavior: smooth;
+}
+
+body {
+  font-family: 'Inter', sans-serif;
+  background-color: var(--bg-color);
+  color: var(--text-main);
+  line-height: 1.6;
+  transition: background-color 0.4s cubic-bezier(0.4, 0, 0.2, 1), color 0.4s ease;
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+  overflow-x: hidden;
+}
+
+/* 3. Luxury Typography */
+h1, h2, h3, .nav-title {
+  font-family: 'Inter', sans-serif; /* Clean professional font */
+  font-weight: 700;
+  letter-spacing: -0.02em;
+  color: var(--text-main);
+}
+
+/* Special heading style for "Official" titles */
+.luxury-text {
+  font-family: 'Playfair Display', serif;
+  font-weight: 700;
+}
+
+p {
+  color: var(--text-muted);
+  font-weight: 400;
+}
+
+/* 4. Global Transitions & UI Polish */
+input, select, textarea, button, .form-container, .navbar {
+  transition: all 0.3s cubic-bezier(0.4, 0, 0.2, 1);
+}
+
+/* 5. Custom Premium Scrollbar */
+::-webkit-scrollbar {
+  width: 10px;
+}
+
+::-webkit-scrollbar-track {
+  background: var(--bg-color);
+}
+
+::-webkit-scrollbar-thumb {
+  background: var(--input-border);
+  border-radius: 20px;
+  border: 3px solid var(--bg-color); /* Creates a "floating" effect */
+}
+
+::-webkit-scrollbar-thumb:hover {
+  background: var(--primary-accent);
+}
+
+/* 6. Utility: High-End Shadow */
+.luxury-shadow {
+  box-shadow: 0 20px 25px -5px rgba(0, 0, 0, 0.1), 0 10px 10px -5px rgba(0, 0, 0, 0.04);
+}

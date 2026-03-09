@@ -1,0 +1,102 @@
+/* src/styles/DocumentUpload.css */
+
+.upload-page-container {
+  padding: 20px;
+  background-color: var(--card-bg);
+  color: var(--text-main);
+  border-radius: 15px;
+  transition: all 0.3s ease;
+}
+
+.upload-header {
+  text-align: center;
+  margin-bottom: 30px;
+}
+
+.upload-icon {
+  width: 60px;
+  margin-bottom: 10px;
+  filter: drop-shadow(0 2px 4px rgba(0,0,0,0.1));
+}
+
+/* Styled File Dropzone */
+.file-upload-box {
+  border: 2px dashed var(--input-border);
+  background-color: var(--bg-color);
+  padding: 40px 20px;
+  border-radius: 12px;
+  text-align: center;
+  cursor: pointer;
+  transition: all 0.2s ease;
+  margin-bottom: 30px;
+  position: relative;
+}
+
+.file-upload-box:hover {
+  border-color: var(--primary-accent);
+  background-color: rgba(74, 144, 226, 0.05);
+}
+
+.file-input-hidden {
+  position: absolute;
+  width: 100%;
+  height: 100%;
+  top: 0;
+  left: 0;
+  opacity: 0;
+  cursor: pointer;
+}
+
+.upload-text {
+  font-weight: 500;
+  color: var(--text-main);
+}
+
+.file-hint {
+  display: block;
+  font-size: 0.8rem;
+  color: #888;
+  margin-top: 8px;
+}
+
+/* Checkbox Section Styling */
+.agreement-section {
+  display: flex;
+  flex-direction: column;
+  gap: 15px;
+  padding: 20px;
+  background-color: var(--bg-color);
+  border-radius: 10px;
+}
+
+.checkbox-wrapper {
+  display: flex;
+  align-items: flex-start;
+  gap: 12px;
+  cursor: pointer;
+}
+
+.custom-checkbox {
+  width: 20px;
+  height: 20px;
+  accent-color: var(--primary-accent);
+  cursor: pointer;
+  margin-top: 3px;
+}
+
+.checkbox-label {
+  font-size: 0.95rem;
+  line-height: 1.4;
+  color: var(--text-main);
+  user-select: none;
+}
+
+/* Dark Mode Specific Glow */
+body.dark-theme .file-upload-box {
+  border-color: #444;
+}
+
+body.dark-theme .file-upload-box:hover {
+  border-color: var(--primary-accent);
+  box-shadow: 0 0 15px rgba(116, 185, 255, 0.1);
+}
